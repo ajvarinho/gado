@@ -1,0 +1,158 @@
+:root {
+  --blower: url('./img/puhalica.png');
+  --leaf: url('./img/list_tru.png');
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-size: 1.125rem;
+    margin: 0;
+    padding: 0;
+    background-color: green;
+}
+
+img {
+    width: 100%;
+}
+
+.svg {
+    height: 0;
+    width: 0;
+}
+
+
+.welcome {
+    position: fixed;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+}
+
+.bg {
+    position: fixed;
+    z-index: 2;
+    z-index: 2;
+    filter: url('#feTurbulence-basic');
+    height: 100%;
+    width: 100%;
+}
+
+#canvas { 
+    position: fixed; 
+    inset: 0; 
+    width: 100%; 
+    height: 100%; 
+    pointer-events: none; 
+    z-index: 5; 
+}
+
+.puhalica {
+    position: absolute;
+    background-image: var(--blower);
+    background-size: 75%;
+    background-repeat: no-repeat;
+    height: 25rem;
+    width: 25rem;
+    z-index: 10;
+}
+
+.welcome > button {
+    position: relative;
+    z-index: 4;
+}
+
+
+main {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    /* filter: url('#feTurbulence-basic'); */
+}
+
+h1 {
+    color: white;
+}
+
+.rock-img {
+    /* cursor: pointer; */
+    cursor: url("./img/puhalica-manje.png") 16 16, auto;
+    transition-duration: 0.3s;
+}
+
+/* .rock-img:hover {
+    transform: translateY(-15rem) rotateZ(-20deg);
+} */
+
+
+
+/**/
+
+.switch_wrap {
+  position: absolute;
+  z-index: 12;
+  background: chartreuse;
+  padding: 1rem;
+  top: 0;
+  left: 0;
+}
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+
+/* Hide default HTML checkbox */
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+/* The slider */
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  -webkit-transition: .4s;
+  transition: .4s;
+  border-radius: 2px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  border: 1px solid;
+  -webkit-transition: .4s;
+  transition: .4s;
+}
+
+input:checked + .slider {
+  background-color: #2196F3;
+}
+
+input:focus + .slider {
+  box-shadow: 0 0 1px #2196F3;
+}
+
+input:checked + .slider:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+}
