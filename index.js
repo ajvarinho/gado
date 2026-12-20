@@ -2,7 +2,7 @@ console.log('alo')
 
 const main = document.querySelector('main');
 
-let rockPath = '../img/rocks/';
+let rockPath = './img/rocks/';
 const pathsArr = [];
 
 for (let i = 1; i <= 16; i++){
