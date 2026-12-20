@@ -2,7 +2,7 @@ console.log('alo')
 
 const main = document.querySelector('main');
 
-let rockPath = './img/rocks/';
+let rockPath = '/img/rocks/';
 const pathsArr = [];
 
 for (let i = 1; i <= 16; i++){
@@ -17,6 +17,7 @@ pathsArr.forEach((img)=>{
     const rockEl = document.createElement('img');
     rockEl.setAttribute('class', 'rock-img');
     rockEl.setAttribute('src', img);
+	console.log('alo', rockEl)
     main.appendChild(rockEl);
 });
 
