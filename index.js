@@ -2,6 +2,8 @@ console.log('alo')
 
 const main = document.querySelector('main');
 
+const contentWrap = document.querySelector('.content-wrap');
+
 let rockPath = 'img/rocks/';
 const pathsArr = [];
 
@@ -18,8 +20,18 @@ pathsArr.forEach((img)=>{
     rockEl.setAttribute('class', 'rock-img');
     rockEl.setAttribute('src', img);
 	console.log('alo', rockEl)
-    main.appendChild(rockEl);
+	const rockWrap = document.createElement('div');
+	rockWrap.setAttribute('class', 'rock-wrap');
+	rockWrap.appendChild(rockEl);
+    contentWrap.appendChild(rockWrap);
 });
+
+//
+const rockWraps = document.querySelectorAll('.rock-wrap');
+
+rockWraps.forEach((el, index)=>{
+	console.log(el, index)
+})
 
 const blowTool = document.querySelector('.puhalica');
 

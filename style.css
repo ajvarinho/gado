@@ -70,24 +70,35 @@ img {
 
 main {
     position: relative;
+    /* filter: url('#feTurbulence-basic'); */
+}
+
+.content-wrap {
+    position: relative;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
-    /* filter: url('#feTurbulence-basic'); */
 }
 
 h1 {
     color: white;
 }
 
-.rock-img {
-    /* cursor: pointer; */
-    cursor: url("./img/puhalica-manje.png") 16 16, auto;
-    transition-duration: 0.3s;
+.rock-wrap {
+  transition-duration: 1s;
 }
 
-/* .rock-img:hover {
-    transform: translateY(-15rem) rotateZ(-20deg);
-} */
+.rock-wrap:active {
+  border: 15px solid blue;
+}
+
+.rock-img {
+  cursor:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'  width='47' height='56' viewport='0 0 100 100' style='fill:black;font-size:28px;'><text y='50%'>👀</text></svg>") 16 0,auto; 
+  transition-duration: 1s;
+}
+
+.rock-img:active {
+  transform: translateY(-3rem) rotateZ(20deg);
+}
 
 
 
